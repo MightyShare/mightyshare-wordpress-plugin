@@ -2,7 +2,7 @@
 Contributors: someguy9
 Tags: og image, open graph image, social image, featured image, open graph
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.6.1
 License: GPLv3
